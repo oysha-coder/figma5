@@ -1,0 +1,300 @@
+/* noto */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* homenaje */
+@import url('https://fonts.googleapis.com/css2?family=Homenaje&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+    overflow-x: hidden;
+}
+
+header {
+    width: 1440px;
+    height: 108px;
+    background-color: rgba(22, 58, 36, 1);
+    padding: 20px 130px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+a {
+    color: #fff;
+}
+
+.btn {
+    width: 141px;
+    height: 52px;
+    background-color: rgba(25, 140, 54, 1);
+    border-radius: 160px;
+    border: none;
+    color: #fff;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.main_section {
+    width: 1440px;
+    height: 544px;
+    background-color: rgba(22, 58, 36, 1);
+    display: flex;
+    align-items: center;
+    padding: 20px 130px;
+}
+
+.main_text {
+    width: 491px;
+    height: 294px;
+}
+
+.main_h1 {
+    font-family: "Homenaje", sans-serif;
+    width: 291px;
+    font-weight: 600;
+    font-size: 48px;
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.main_p {
+    color: rgba(251, 250, 247, 1);
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 27px;
+}
+
+.first_section {
+    width: 1440px;
+    height: 1225px;
+}
+
+.first_section_text_img {
+    display: flex;
+    align-items: center;
+    padding: 20px 130px;
+    gap: 100px;
+}
+
+.first_section_text {
+    width: 394px;
+    height: 200px;
+}
+
+.first_section_h1 {
+    width: 225px;
+    font-family: "Homenaje", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: rgba(22, 58, 36, 1);
+    margin-bottom: 28px;
+}
+
+.first_section_p {
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgba(22, 58, 36, 1);
+}
+
+.first_second {
+    width: 1180px;
+    height: 423px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.first_second_text {
+    width: 393px;
+    height: 200px;
+    padding: 20px 130px;
+
+}
+
+.first_second_text_h {
+    width: 276px;
+    font-family: "Homenaje", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: rgba(22, 58, 36, 1);
+    margin-bottom: 27px;
+}
+
+.first_second_text_p {
+    width: 380px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgba(22, 58, 36, 1);
+}
+
+.first_third {
+    width: 1180px;
+    height: 294px;
+    padding: 20px 130px;
+}
+
+.first_third_h {
+    width: 539px;
+    margin-top: 113px;
+    margin-left: 450px;
+    font-family: "Homenaje", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: rgba(22, 58, 36, 1);
+    margin-bottom: 27px;
+}
+
+.icons {
+    width: 984px;
+    height: 59px;
+    margin-left: 228px;
+}
+
+.image {
+    margin-right: 87px;
+}
+
+.image2 {
+    margin-bottom: 5px;
+}
+
+.image4 {
+    margin-bottom: 5px;
+}
+
+.second_section {
+    width: 1440px;
+    height: 588px;
+    padding: 121px 130px;
+    background-color: rgba(22, 58, 36, 1);
+    margin-top: 60px;
+}
+
+.second_section_h {
+    margin-left: 320px;
+    margin-bottom: 66px;
+    font-family: "Homenaje", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: #fff;
+    margin-bottom: 27px;
+}
+
+.second_section_text {
+    width: 1440px;
+    height: 328px;
+}
+
+.second_section_card {
+    width: 1180px;
+    height: 254px;
+    padding: 20px 130px;
+    display: flex;
+    gap: 100px;
+
+}
+
+.second_section_p1 {
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.second_section_p2 {
+    width: 198px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #fff;
+}
+
+footer {
+    width: 1440px;
+    height: 194px;
+}
+
+.footer_text {
+    width: 1180px;
+    height: 84px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 230px;
+}
+
+.footer_h1 {
+    width: 242px;
+    font-family: "Homenaje", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin-left: 343px;
+    color: rgba(22, 58, 36, 1);
+}
+
+.icons2 {
+    width: 393px;
+    height: 32px;
+    margin-right: -457px;
+    margin-top: 15px;
+    color: rgba(25, 140, 54, 1);
+}
+
+hr {
+    width: 1180px;
+    color: gray;
+    margin-left: 50px;
+    margin-bottom: 25px;
+}
+
+.footer_text2 {
+    width: 1180px;
+    height: 49px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_text_h1 {
+    width: 462px;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    margin-left: 50px;
+    color: rgba(22, 58, 36, 1);
+}
+
+.navigator {
+    height: 19px;
+    display: flex;
+    gap: 14px;
+    color: rgba(25, 140, 54, 1);
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+
+}
